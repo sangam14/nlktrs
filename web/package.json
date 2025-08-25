@@ -1,0 +1,24 @@
+{
+  "name": "nlktrs-web-demo",
+  "version": "0.1.0",
+  "description": "Web demo for NLKTRS - Natural Language Processing Toolkit for Rust",
+  "main": "index.html",
+  "scripts": {
+    "build": "wasm-pack build ../ --target web --out-dir pkg",
+    "dev": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080",
+    "start": "npm run build && npm run serve"
+  },
+  "keywords": [
+    "nlp",
+    "rust",
+    "wasm",
+    "natural-language-processing",
+    "text-processing"
+  ],
+  "author": "NLKTRS Team",
+  "license": "MIT",
+  "devDependencies": {
+    "wasm-pack": "^0.13.1"
+  }
+}
